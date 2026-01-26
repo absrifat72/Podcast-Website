@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/tailwind.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="images/logo.png" />
+    <title>TechWave</title>
+  </head>
+  <body class="bg-[#1a0b2e] font-[Inter]">
+    <!-- Header Part Start -->
+    <header>
+      <!-- Navbar Start -->
+      <nav class="navbar wrapper py-3">
+        <div class="menu">
+          <input type="checkbox" name="" id="menu" />
+          <!-- Site Logo -->
+          <div class="logo">
+            <img class="h-8" src="images/TechWave.png" alt="TechWave Logo" />
+            <label for="menu"
+              ><img class="h-6" src="images/hamburger-menu.png" alt="Menu"
+            /></label>
+          </div>
+          <!-- Menus -->
+          <div class="items">
+            <a href="#" class="item">About</a>
+            <a href="#" class="item">Episodes</a>
+            <a href="#" class="item">Host</a>
+          </div>
+          <button
+            class="sub_btn text-white px-6 py-2 mx-4 rounded-full hidden md:flex items-center"
+          >
+            Subscribe
+            <img class="pl-2" src="images/ArrowRight.png" alt="Arrow" />
+          </button>
+        </div>
+      </nav>
+
+      <!-- Navbar End -->
+    </header>
+    <!-- Header Part End -->
+
+    <!-- Main Part Start -->
+    <main>
+      <!-- Hero Section Start -->
+      <div class="hero_sec py-20">
+        <div
+          class="hero_content wrapper flex flex-col justify-center items-center"
+        >
+          <div class="hero_logo pb-5 relative inline-block">
+            <span
+              class="hero_badge absolute top-6 right-6 inline-flex items-center gap-x-1.5 py-2 px-4 rounded-full text-[18px] font-bold bg-[#00FF88] z-1"
+              >NEW</span
+            >
+            <img src="images/logo.png" class="w-[350px] relative" />
+          </div>
+          <div class="hero_texts text-center text-white">
+            <div class="text-[60px] font-bold">TechWave</div>
+            <div class="text-[16px]">
+              Your daily dose of tech insights, productivity hacks, and personal
+              growth
+            </div>
+          </div>
+          <div class="hero_btns flex pt-8">
+            <!-- Spotify Button -->
+            <div
+              class="spotify_btn text-white text-center flex justify-center items-center mr-4 py-2 px-4 rounded-full hover:cursor-pointer"
+            >
+              <img src="images/spotify.png" class="pr-2" />
+              Listen On Spotify
+            </div>
+            <!-- Subscribe Button -->
+            <div
+              class="subscribe_btn text-[#00FF88] flex justify-center items-center py-2 px-4 rounded-full hover:cursor-pointer"
+            >
+              <img src="images/message.png" id="msg" class="pr-2" />
+              Subscribe
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Hero Section End -->
+
+      <!-- About Section Start -->
+      <div class="about_sec pb-20 wrapper">
+        <div class="about_content p-10">
+          <!-- Common Heading -->
+          <div
+            class="cmn_heading text-center text-white text-[48px] font-bold pb-4"
+          >
+            About The Podcast
+          </div>
+          <div class="text-center text-white text-[16px]">
+            TechWave is your go-to podcast for staying ahead in the fast-paced
+            world of technology.<br />
+            We break down complex topics into digestible insights, explore
+            productivity strategies that actually work,<br />
+            and share stories of personal growth from industry leaders.
+            <br /><br />
+            Join thousands of young professionals and tech enthusiasts who start
+            their day with TechWave.
+          </div>
+        </div>
+        <!-- Counter Section -->
+        <div
+          class="counter_sec pt-10 text-white grid gap-4 justify-center sm:justify-center lg:justify-center xl:justify-center gird-cols-2 sm:grid-cols-2 md:grid-cols-4 lg:gird-cols-4 xl:grid-cols-4"
+        >
+          <div
+            class="monthly font-[16px] flex flex-col justify-center items-center"
+          >
+            <span
+              class="flex justify-center text-[48px] font-bold text-green-400"
+              >150k+</span
+            >
+            Monthly Listeners
+          </div>
+          <div
+            class="episodes font-[16px] flex flex-col justify-center items-center"
+          >
+            <span
+              class="flex justify-center text-[48px] font-bold text-green-400"
+              >200+</span
+            >
+            Episodes Published
+          </div>
+          <div
+            class="average font-[16px] flex flex-col justify-center items-center"
+          >
+            <span
+              class="flex justify-center text-[48px] font-bold text-green-400"
+              >4.9★</span
+            >
+            Average Rating
+          </div>
+          <div
+            class="industry font-[16px] flex flex-col justify-center items-center"
+          >
+            <span
+              class="flex justify-center text-[48px] font-bold text-green-400"
+              >50+</span
+            >
+            Industry Experts
+          </div>
+        </div>
+      </div>
+      <!-- About Section End -->
+
+      <!-- Choose Section Start -->
+      <div class="choose_sec bg-[#230E3D] py-20">
+        <!-- Common Heading -->
+        <div
+          class="cmn_heading text-center text-white text-[48px] font-bold pb-10"
+        >
+          Why Choose TechWave
+        </div>
+        <div class="choose_content wrapper">
+          <div class="grid grid-cols-12 grid-rows-4 gap-4 mx-10">
+            <!-- Grid 1 -->
+            <div
+              class="col-span-12 row-span-4 md:col-span-6 bg-[#2a0f4d] p-10 rounded-4xl grid content-center"
+            >
+              <img src="images/headphone.png" class="pb-5" />
+              <div class="choose_texts">
+                <div class="text-white text-[24px] font-bold pb-2">
+                  Premium Audio Quality
+                </div>
+                <div class="text-white text-[16px]">
+                  Experience crystal-clear sound with professional-grade
+                  recording equipment and expert audio engineering. Every
+                  episode is mastered for optimal listening across all devices
+                  and platforms.
+                </div>
+              </div>
+            </div>
+            <!-- Grid 2 -->
+            <div
+              class="col-span-12 row-span-2 col-start-1 md:col-start-7 md:col-span-6 bg-[#2a0f4d] p-10 rounded-4xl grid content-center"
+            >
+              <img src="images/device.png" class="pb-5" />
+              <div class="choose_texts">
+                <div class="text-white text-[24px] font-bold pb-2">
+                  Mobile Friendly
+                </div>
+                <div class="text-white text-[16px]">
+                  Listen on the go with seamless mobile experience and offline
+                  downloads.
+                </div>
+              </div>
+            </div>
+            <!-- Grid 3 -->
+            <div
+              class="col-span-12 row-span-2 col-start-1 md:col-start-7 md:col-span-6 bg-[#2a0f4d] p-10 rounded-4xl grid content-center"
+            >
+              <img src="images/location.png" class="pb-5" />
+              <div class="choose_texts">
+                <div class="text-white text-[24px] font-bold pb-2">
+                  Global Community
+                </div>
+                <div class="text-white text-[16px]">
+                  Connect with tech enthusiasts from over 120 countries
+                  worldwide.
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="grid grid-cols-12 grid-rows-4 gap-4 px-10 pt-4">
+            <!-- Grid 4 -->
+            <div
+              class="col-span-12 row-span-4 md:col-span-8 bg-[#2a0f4d] p-10 rounded-4xl grid content-center"
+            >
+              <img src="images/fast.png" class="pb-5" />
+              <div class="choose_texts">
+                <div class="text-white text-[24px] font-bold pb-2">
+                  Exclusive Interviews
+                </div>
+                <div class="text-white text-[16px]">
+                  Get unprecedented access to industry titans, startup founders,
+                  and tech visionaries. Our host secures exclusive conversations
+                  you won't find anywhere else, diving deep into their journeys,
+                  failures, and success strategies.
+                </div>
+              </div>
+            </div>
+            <!-- Grid 5 -->
+            <div
+              class="col-span-12 row-span-4 col-start-1 md:col-start-9 md:col-span-4 bg-[#2a0f4d] p-10 rounded-4xl grid content-center"
+            >
+              <img src="images/resource.png" class="pb-5" />
+              <div class="choose_texts">
+                <div class="text-white text-[24px] font-bold pb-2">
+                  Rich Resources
+                </div>
+                <div class="text-white text-[16px]">
+                  Access show notes, transcripts, and additional learning
+                  materials for every episode.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Choose Section End -->
+
+      <!-- Featured Section Start -->
+      <div class="feature_sec py-24 wrapper">
+        <!-- Common Heading -->
+        <div
+          class="cmn_heading text-center text-white text-[48px] font-bold pb-10"
+        >
+          Featured Episodes
+        </div>
+        <div
+          class="featured_content grid gap-4 justify-center sm:justify-center items-center lg:justify-center xl:justify-center xl:grid-cols-3 pl-4"
+        >
+          <!-- Featured Cards 1 -->
+          <div class="featured_card bg-[#250D44] rounded-3xl w-[380px]">
+            <iframe
+              class="rounded-t-3xl"
+              width="380"
+              height="214"
+              src="https://www.youtube.com/embed/P-4pbFcERnk?si=OH-PwYc4XkAJ33jw"
+              title="YouTube video player"
+              frameborder="0"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+            <div class="feature_titles p-5">
+              <div class="text-white text-[24px] font-bold pb-4">
+                The Future of AI in Everyday Life
+              </div>
+              <div class="text-white pb-4">
+                Exploring how artificial intelligence is transforming our daily
+                routines and what to expect in the next decade.
+              </div>
+              <div class="text-white flex items-center">
+                <img src="images/clock.png" class="pr-2" />
+                42 min
+              </div>
+            </div>
+          </div>
+          <!-- Featured Cards 2 -->
+          <div class="featured_card bg-[#250D44] rounded-3xl w-[380px]">
+            <iframe
+              class="rounded-t-3xl"
+              width="380"
+              height="214"
+              src="https://www.youtube.com/embed/P-4pbFcERnk?si=OH-PwYc4XkAJ33jw"
+              title="YouTube video player"
+              frameborder="0"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+            <div class="feature_titles p-5">
+              <div class="text-white text-[24px] font-bold pb-4">
+                Building Better Habits for Remote Work
+              </div>
+              <div class="text-white pb-4">
+                Practical strategies for staying productive and maintaining
+                work-life balance in a remote environment.
+              </div>
+              <div class="text-white flex items-center">
+                <img src="images/clock.png" class="pr-2" />
+                35 min
+              </div>
+            </div>
+          </div>
+          <!-- Featured Cards 3 -->
+          <div class="featured_card bg-[#250D44] rounded-3xl w-[380px]">
+            <iframe
+              class="rounded-t-3xl"
+              width="380"
+              height="214"
+              src="https://www.youtube.com/embed/P-4pbFcERnk?si=OH-PwYc4XkAJ33jw"
+              title="YouTube video player"
+              frameborder="0"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+            <div class="feature_titles p-5">
+              <div class="text-white text-[24px] font-bold pb-4">
+                Career Growth in Tech: A Roadmap
+              </div>
+              <div class="text-white pb-4">
+                Expert advice on navigating your tech career from junior
+                developer to senior leadership roles.
+              </div>
+              <div class="text-white flex items-center">
+                <img src="images/clock.png" class="pr-2" />
+                42 min
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Featured Section End -->
+
+      <!-- Host Section Start -->
+      <div class="host_sec pb-20 flex flex-col items-center">
+        <!-- Common Heading -->
+        <div
+          class="cmn_heading text-center text-white text-[48px] font-bold pb-10"
+        >
+          Meet The Host
+        </div>
+        <div
+          class="host_content bg-[#230E3D] wrapper flex flex-col sm:flex-row items-center rounded-4xl p-8 mx-8"
+        >
+          <div class="host_img sm:mr-8">
+            <img src="images/host.png" class="" />
+          </div>
+          <div
+            class="host_titles text-white flex flex-col items-center sm:items-start"
+          >
+            <div class="host_name text-[32px] font-bold pb-4">Alex Kumar</div>
+            <div
+              class="host_description text-[16px] font-light text-[#E6E6E6] pb-4"
+            >
+              Tech entrepreneur, productivity expert, and lifelong learner. Alex
+              has been in the tech industry for over 10 years, working with
+              startups and Fortune 500 companies. Through TechWave, Alex shares
+              insights from industry leaders and practical advice for anyone
+              looking to grow in tech.
+            </div>
+            <div class="host_social flex items-center">
+              <div
+                class="linkedin p-2 rounded-full border-2 border-purple-900 hover:cursor-pointer mr-2"
+              >
+                <img src="images/linkedin.png" class="" />
+              </div>
+              <div
+                class="Twitter p-2 rounded-full border-2 border-purple-900 hover:cursor-pointer mr-2"
+              >
+                <img src="images/x.png" class="" />
+              </div>
+              <div
+                class="Instagram p-2 rounded-full border-2 border-purple-900 hover:cursor-pointer mr-2"
+              >
+                <img src="images/instagram.png" class="" />
+              </div>
+              <div
+                class="Youtube p-2 rounded-full border-2 border-purple-900 hover:cursor-pointer"
+              >
+                <img src="images/youtube.png" class="" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Host Section End -->
+    </main>
+    <!-- Main Part End -->
+
+    <!-- Footer Part Start -->
+    <footer>
+      <div class="footer_sec py-24">
+        <div class="footer_part wrapper">
+          <div class="footer_content flex flex-col justify-center items-center">
+            <img src="images/TechWave.png" class="mb-5" />
+            <!-- Footer Social Medias -->
+            <div
+              class="footer_social text-[#E6E6E6] font-light grid gap-4 justify-items-center sm:justify-center lg:justify-center grid-cols-2 sm:grid-cols-2 md:grid-cols-4 lg:gird-cols-4 xl:justify-center xl:grid-cols-4 mb-8"
+            >
+              <!-- Spotify -->
+              <div class="spotify flex items-center mr-10 hover:cursor-pointer">
+                <img src="images/spotify.png" class="mr-2" />
+                Spotify
+              </div>
+              <!-- Apple Podcasts -->
+              <div
+                class="Apple Podcasts flex items-center mr-10 hover:cursor-pointer"
+              >
+                <img src="images/apple-podcast.png" class="mr-2" />
+                Apple Podcasts
+              </div>
+              <!-- Youtube -->
+              <div class="Youtube flex items-center mr-10 hover:cursor-pointer">
+                <img src="images/youtube-podcast.png" class="mr-2" />
+                Youtube
+              </div>
+              <!-- Twitter -->
+              <div class="Twitter flex items-center hover:cursor-pointer">
+                <img src="images/twitter.png" class="mr-2" />
+                Twitter
+              </div>
+            </div>
+            <div class="footer_copyright text-[#d6d6d6]">
+              © 2026 TechWave Podcast. All rights reserved.
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Footer Part End -->
+    <!-- TailwindCSS JavaScript -->
+    <span>
+      <script src="js/browser@4.js"></script>
+    </span>
+  </body>
+</html>
